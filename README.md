@@ -9,6 +9,7 @@ lifecycle, an HTML sanitiser, Sections support, and a visual editor.
 
 ## Installation
 
+<!-- ha-marketplace:exclude-start -->
 The card is distributed through HACS as a custom repository.
 
 [![Open your Home Assistant instance and add this repository to HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=trooperthorn&repository=ha_card_HTML-Jinja2-Template&category=plugin)
@@ -27,6 +28,7 @@ The card is distributed through HACS as a custom repository.
    ```
 
 4. Hard refresh the browser.
+<!-- ha-marketplace:exclude-end -->
 
 ### Switching from the upstream install
 
