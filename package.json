@@ -26,26 +26,24 @@
   },
   "homepage": "https://github.com/trooperthorn/ha_card_HTML-Jinja2-Template#readme",
   "devDependencies": {
-    "@rollup/plugin-commonjs": "^24.0.1",
+    "@rollup/plugin-commonjs": "^29.1.0",
     "@rollup/plugin-json": "^6.0.0",
     "@rollup/plugin-node-resolve": "^15.0.1",
     "@rollup/plugin-terser": "^1.0.0",
     "@rollup/plugin-typescript": "^11.1.6",
     "@types/node": "^22.20.1",
-    "@typescript-eslint/eslint-plugin": "^7.18.0",
-    "@typescript-eslint/parser": "^7.18.0",
-    "eslint": "^8.57.0",
-    "eslint-config-prettier": "^9.1.0",
-    "eslint-plugin-import": "^2.20.1",
-    "eslint-plugin-prettier": "^5.2.1",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-prettier": "^5.5.7",
     "jsdom": "^25.0.1",
     "prettier": "^3.3.3",
     "rollup": "^3.29.5",
     "typescript": "^5.6.3",
-    "vitest": "^4.1.11"
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^4.1.12"
   },
   "dependencies": {
-    "dompurify": "^3.2.0",
+    "dompurify": "^3.5.1",
     "lit": "^3.2.1",
     "tslib": "^2.7.0"
   }

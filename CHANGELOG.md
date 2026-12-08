@@ -2,6 +2,21 @@
 
 The format follows Keep a Changelog. Versions are CalVer `YYYY.MM.DD.N`.
 
+## Unreleased
+
+### Security
+
+- DOMPurify, which is bundled into the card, is updated from 3.4.15 to 3.5.1
+  for GHSA-hrxw-jjj6-2g2j and the related 3.4.x advisories. The card does not
+  use `SAFE_FOR_TEMPLATES`, `IN_PLACE`, or XHTML parsing, which those
+  advisories concern, so the update is preventive.
+
+### Changed
+
+- `ha-icon`, `ha-svg-icon`, and `ha-alert` are now removed when they appear
+  inside SVG or MathML, where they are not custom elements. In HTML they are
+  kept as before.
+
 ## 2026.09.08.1
 
 First release of the fork. The element name `html-template-card` and the
