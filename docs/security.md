@@ -34,6 +34,8 @@ result verbatim. Inserting that result with `innerHTML` does not execute
 - `class` and inline `style` attributes.
 - `ha-icon`, `ha-svg-icon`, and `ha-alert` with the `icon`, `path`,
   `alert-type`, and `title` attributes, through `CUSTOM_ELEMENT_HANDLING`.
+  Only in HTML: since DOMPurify 3.5.0 these names are removed inside SVG or
+  MathML, where they are not custom elements.
 
 The test suite round-trips the Yamaha receiver display face used on the
 household dashboards through the profile and asserts that the `<style>` block,
