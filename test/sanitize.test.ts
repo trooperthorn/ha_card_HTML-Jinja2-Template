@@ -57,6 +57,16 @@ describe('sanitizeHtml keeps', () => {
     expect(root.querySelector('ha-alert')?.getAttribute('title')).toBe('t');
   });
 
+  it('drops the allowed HA elements inside SVG, where they are not custom elements', () => {
+    const out = sanitizeHtml(
+      '<svg><ha-icon icon="mdi:x" onclick="x()"></ha-icon></svg><ha-icon icon="mdi:y"></ha-icon>',
+    );
+    const root = parse(out);
+    expect(root.querySelector('svg ha-icon')).toBeNull();
+    expect(root.querySelector('ha-icon')?.getAttribute('icon')).toBe('mdi:y');
+    expect(out).not.toContain('onclick');
+  });
+
   it('drops other custom elements', () => {
     const out = sanitizeHtml('<my-widget on="x">inner</my-widget>');
     expect(out).not.toContain('my-widget');
