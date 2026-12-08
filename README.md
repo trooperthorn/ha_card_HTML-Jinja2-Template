@@ -9,7 +9,14 @@ lifecycle, an HTML sanitiser, Sections support, and a visual editor.
 
 ## Installation
 
-The card is distributed through HACS as a custom repository.
+<!-- ha-marketplace:exclude-start -->
+On Home Assistant 2026.11 and later, install the card from the Marketplace,
+which replaces HACS:
+
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=trooperthorn&repository=ha_card_HTML-Jinja2-Template&category=plugin)
+
+On Home Assistant versions before 2026.11, the card is distributed through
+HACS as a custom repository.
 
 [![Open your Home Assistant instance and add this repository to HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=trooperthorn&repository=ha_card_HTML-Jinja2-Template&category=plugin)
 
@@ -27,6 +34,7 @@ The card is distributed through HACS as a custom repository.
    ```
 
 4. Hard refresh the browser.
+<!-- ha-marketplace:exclude-end -->
 
 ### Switching from the upstream install
 
